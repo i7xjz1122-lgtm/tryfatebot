@@ -1,0 +1,18 @@
+{
+  "guilds": {
+    "1444364652111859772": {
+      "volume": 2,
+      "nickname": "1",
+      "buttons": true,
+      "playinvc": false,
+      "owners": [
+        "1411378742797926491"
+      ],
+      "lang": "ar"
+    },
+    "1464923080873869334": {
+      "volume": 2
+    }
+  },
+  "_meta": {}
+}
